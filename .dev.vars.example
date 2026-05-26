@@ -1,0 +1,5 @@
+DISCORD_APPLICATION_ID="your-discord-application-id"
+DISCORD_PUBLIC_KEY="your-discord-application-public-key"
+DISCORD_BOT_TOKEN="your-discord-bot-token"
+DISCORD_ALLOWED_GUILD_ID="optional-test-guild-id"
+DEBUG_TOKEN="optional-random-token-for-local-scheduler-tests"

@@ -1,0 +1,14 @@
+name = "neko-reminder"
+main = "src/index.ts"
+compatibility_date = "2026-05-26"
+
+[vars]
+TIMEZONE = "Asia/Tokyo"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "neko_reminder"
+database_id = "replace-with-your-d1-database-id"
+
+[triggers]
+crons = ["0 1,9 * * *"]
